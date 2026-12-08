@@ -2,6 +2,10 @@
 
 A turn-based tactics game where **Humans** and **Undead** clash on a grid. Every attack opens a duel: a short minigame, different for each class, decides the damage, and both players play their own at the same time.
 
+<p align="center">
+  <img src="docs/preview.gif" width="720" alt="Gameplay: turns on the grid, then duels with their minigames">
+</p>
+
 <img width="1190" height="763" alt="image" src="https://github.com/user-attachments/assets/e21ab6ef-1edb-4bbd-81d7-cc40fa35dc37" />
 
 ## Features
